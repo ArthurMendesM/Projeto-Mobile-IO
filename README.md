@@ -57,8 +57,28 @@ Via GCC no terminal:
 ```bash
 gcc -std=c11 -Wall -Wextra -pthread mainTesteEstudante1.c buffer.c logger.c -o teste_estudante1
 ./teste_estudante1
-### 2. Teste Experimento 1 (Integrante 2)
-Via GCC no terminal:
+### 2. Experimento 1 — Aquisição com Smartphone (Integrante 2)
+
+Arquivos usados: `main_exp1.c`, `io_mobile.c`, `io_mobile.h`, `buffer.c`, `logger.c`.
+
+A comunicação HTTP usa apenas sockets nativos (Winsock no Windows e sockets POSIX no Linux). Não é necessário instalar `libcurl` nem outra biblioteca de JSON.
+
+**Compilação**
+
+Linux / WSL:
 ```bash
-gcc main_exp1.c io_mobile.c buffer.c logger.c -o exp1 -lpthread -lm (Linux)
-././exp1 (IP informado no phypox) 60
+gcc -Wall -Wextra main_exp1.c io_mobile.c buffer.c logger.c -o exp1 -lpthread -lm
+```
+
+Windows (MinGW):
+```bash
+gcc -Wall -Wextra main_exp1.c io_mobile.c buffer.c logger.c -o exp1.exe -lws2_32
+```
+
+```bash
+./exp1 <IP_DO_CELULAR> <DURACAO_SEG>
+```
+
+Exemplo (coleta de 60 segundos):
+```bash
+./exp1 192.168.0.3 60

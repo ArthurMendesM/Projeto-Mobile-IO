@@ -26,8 +26,8 @@ O projeto segue o modelo clássico **Produtor-Consumidor** com separação entre
 - `buffer.h` / `buffer.c` — Buffer circular *thread-safe* com Mutex, Condition Variables e políticas *Blocking* e *Drop Oldest*.
 - `logger.h` / `logger.c` — Geração de arquivos `.log` e utilitários portáveis de tempo (Windows/Linux).
 - `mainTesteEstudante1.c` — Teste isolado de concorrência, sobrecarga e integridade do buffer/logger.
-- `io_mobile.h` / `io_mobile.c` — *[Integrante 2]* Cliente HTTP para o phyphox, parser JSON e thread produtora.
-- `mainTesteEstudante2.c` — *[Integrante 2]* Teste de aquisição e execução do Experimento 1.
+- `io_mobile.h` / `io_mobile.c` — Cliente HTTP para o phyphox, parser JSON e thread produtora.
+- `main_exp1.c` —Teste de aquisição e execução do Experimento 1.
 - `consumidor.h` / `consumidor.c` — *[Integrante 3]* Threads consumidoras e processamento das amostras.
 - `main.c` — *[Integrante 3]* Aplicação principal integrada e bateria dos Experimentos 2, 3 e 4.
 - `CMakeLists.txt` — Configuração de build via CMake (com vinculação automática de Pthreads).
@@ -39,7 +39,7 @@ O projeto segue o modelo clássico **Produtor-Consumidor** com separação entre
 ### Computador
 - Compilador C com suporte a **C11** e **Pthreads** (`gcc` no Linux ou MinGW-w64 / CLion no Windows).
 - CMake 3.20+ (opcional, caso utilize CLion ou build via CMake).
-- *[ATUALIZAR — Integrante 2: listar aqui caso seja necessária alguma biblioteca HTTP/JSON extra, como `libcurl`, ou confirmar se usa apenas sockets nativos].*
+- A comunicação HTTP foi implementada com sockets nativos,sem bibliotecas externas como libcurl.
 
 ### Smartphone
 1. Instale o aplicativo gratuito **phyphox** (Android ou iOS).
@@ -57,3 +57,8 @@ Via GCC no terminal:
 ```bash
 gcc -std=c11 -Wall -Wextra -pthread mainTesteEstudante1.c buffer.c logger.c -o teste_estudante1
 ./teste_estudante1
+### 2. Teste Experimento 1 (Integrante 2)
+Via GCC no terminal:
+```bash
+gcc main_exp1.c io_mobile.c buffer.c logger.c -o exp1 -lpthread -lm (Linux)
+././exp1 (IP informado no phypox) 60

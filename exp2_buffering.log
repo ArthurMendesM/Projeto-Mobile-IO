@@ -1,0 +1,138 @@
+--------------------------------------------------
+Experimento:          Exp 2.1 - Buffer 10 | Blocking
+Horario da execucao:  09/12/2026 20:39:01
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    10 posicoes
+Politica de buffer:   Blocking (Politica A)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.072 s
+Amostras recebidas:   317
+Amostras processadas: 317
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   148
+Taxa de aquisicao:    21.03 amostras/s
+Taxa processamento:   21.03 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.5225, min=0.3352, max=0.7278
+  Y (m/s^2):         media=1.3966, min=1.2354, max=1.5060
+  Z (m/s^2):         media=9.6209, min=8.9423, max=10.3094
+  Magnitude |a|:     media=9.7358, min=9.0746, max=10.4181
+
+--------------------------------------------------
+Experimento:          Exp 2.2 - Buffer 10 | Drop Oldest
+Horario da execucao:  09/12/2026 20:39:16
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    10 posicoes
+Politica de buffer:   Drop Oldest (Politica B)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.078 s
+Amostras recebidas:   269
+Amostras processadas: 269
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    17.84 amostras/s
+Taxa processamento:   17.84 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.5926, min=0.1125, max=1.3312
+  Y (m/s^2):         media=1.3631, min=0.6919, max=2.4229
+  Z (m/s^2):         media=9.6200, min=8.3318, max=10.7619
+  Magnitude |a|:     media=9.7353, min=8.4702, max=10.9554
+
+--------------------------------------------------
+Experimento:          Exp 2.3 - Buffer 100 | Blocking
+Horario da execucao:  09/12/2026 20:39:33
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    100 posicoes
+Politica de buffer:   Blocking (Politica A)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.698 s
+Amostras recebidas:   305
+Amostras processadas: 305
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    19.43 amostras/s
+Taxa processamento:   19.43 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.6115, min=0.5914, max=0.6321
+  Y (m/s^2):         media=1.3527, min=1.3096, max=1.3862
+  Z (m/s^2):         media=9.6136, min=9.5409, max=9.6726
+  Magnitude |a|:     media=9.7276, min=9.6495, max=9.7881
+
+--------------------------------------------------
+Experimento:          Exp 2.4 - Buffer 100 | Drop Oldest
+Horario da execucao:  09/12/2026 20:39:48
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    100 posicoes
+Politica de buffer:   Drop Oldest (Politica B)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.048 s
+Amostras recebidas:   274
+Amostras processadas: 274
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    18.21 amostras/s
+Taxa processamento:   18.21 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.6115, min=0.5818, max=0.6345
+  Y (m/s^2):         media=1.3521, min=1.3168, max=1.3886
+  Z (m/s^2):         media=9.6129, min=9.5481, max=9.6726
+  Magnitude |a|:     media=9.7268, min=9.6676, max=9.7842
+
+--------------------------------------------------
+Experimento:          Exp 2.5 - Buffer 1000 | Blocking
+Horario da execucao:  09/12/2026 20:40:04
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    1000 posicoes
+Politica de buffer:   Blocking (Politica A)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.064 s
+Amostras recebidas:   242
+Amostras processadas: 242
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    16.06 amostras/s
+Taxa processamento:   16.06 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.6124, min=0.5219, max=0.6800
+  Y (m/s^2):         media=1.3542, min=1.2402, max=1.4102
+  Z (m/s^2):         media=9.6137, min=9.4451, max=9.7037
+  Magnitude |a|:     media=9.7280, min=9.5467, max=9.8168
+
+--------------------------------------------------
+Experimento:          Exp 2.6 - Buffer 1000 | Drop Oldest
+Horario da execucao:  09/12/2026 20:40:19
+Sensor:               Acelerometro (phyphox)
+Tamanho do buffer:    1000 posicoes
+Politica de buffer:   Drop Oldest (Politica B)
+Consumidores:         1
+Atraso consumidor:    45 ms
+Tempo de execucao:    15.105 s
+Amostras recebidas:   271
+Amostras processadas: 271
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    17.94 amostras/s
+Taxa processamento:   17.94 amostras/s
+--------------------------------------------------
+
+Metricas de Processamento (Acelerometro):
+  X (m/s^2):         media=0.6112, min=0.5890, max=0.6369
+  Y (m/s^2):         media=1.3531, min=1.3168, max=1.3910
+  Z (m/s^2):         media=9.6139, min=9.5433, max=9.6798
+  Magnitude |a|:     media=9.7279, min=9.6562, max=9.7954
+

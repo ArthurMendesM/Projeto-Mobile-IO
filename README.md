@@ -78,3 +78,39 @@ gcc -Wall -Wextra main_exp1.c io_mobile.c buffer.c logger.c -o exp1.exe -lws2_32
 Exemplo (coleta de 60 segundos):
 ```bash
 ./exp1 192.168.0.3 60
+```
+
+### 3. Sistema Completo e Experimentos 2, 3 e 4 (Integrante 3)
+
+**Compilação (Linux / WSL)**
+```bash
+gcc -std=gnu11 -Wall -Wextra main.c consumidor.c io_mobile.c buffer.c logger.c -o mobile_io_manager -pthread -lm
+```
+
+**Compilação (Windows / MinGW)**
+```bash
+gcc -std=gnu11 -Wall -Wextra main.c consumidor.c io_mobile.c buffer.c logger.c -o mobile_io_manager.exe -lpthread -lws2_32 -lm
+```
+
+**Execução da Bateria Automatizada (Experimentos 2, 3 e 4)**
+```bash
+./mobile_io_manager --ip <IP_DO_CELULAR> --duracao 15
+```
+Executa sequencialmente os cenários de **Buffering** (10, 100 e 1.000 posições), **Concorrência** (1 vs. 2 consumidores) e **Sobrecarga** (*Blocking* vs. *Drop Oldest*), gerando `exp2_buffering.log`, `exp3_concorrencia.log`, `exp4_sobrecarga.log` e `experimentos_2_3_4_completo.log`.
+
+**Execução Individual Customizada**
+```bash
+./mobile_io_manager --ip <IP_DO_CELULAR> --single --buffer 100 --politica drop --consumidores 2 --atraso 45 --duracao 15 --log custom.log
+```
+*(Para testar sem smartphone conectado, adicione `--sim` ao comando.)*
+
+---
+
+## Arquivos de Dados e Logs Experimentais
+
+- `dados_exp1.csv` — Amostras brutas do acelerômetro coletadas via smartphone (Experimento 1).
+- `exp1.log` — Registro de aquisição e taxa de amostragem (Experimento 1).
+- `exp2_buffering.log` — Comparação entre tamanhos de buffer (10, 100 e 1.000) nas políticas *Blocking* e *Drop Oldest*.
+- `exp3_concorrencia.log` — Comparação entre 1 e 2 threads consumidoras.
+- `exp4_sobrecarga.log` — Comportamento sob sobrecarga de processamento.
+- `experimentos_2_3_4_completo.log` — Log consolidado de toda a bateria experimental.

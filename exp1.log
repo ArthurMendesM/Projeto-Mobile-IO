@@ -1,0 +1,17 @@
+--------------------------------------------------
+Experimento:          Experimento 1 - Aquisicao smartphone
+Horario da execucao:  09/12/2026 20:34:08
+Sensor:               Acelerometro
+Tamanho do buffer:    100 posicoes
+Politica de buffer:   Blocking (Politica A)
+Consumidores:         1
+Atraso consumidor:    0 ms
+Tempo de execucao:    60.021 s
+Amostras recebidas:   1676
+Amostras processadas: 1676
+Amostras descartadas: 0 (0.00%)
+Bloqueios produtor:   0
+Taxa de aquisicao:    27.92 amostras/s
+Taxa processamento:   27.92 amostras/s
+--------------------------------------------------
+
